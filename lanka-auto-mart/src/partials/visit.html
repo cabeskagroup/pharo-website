@@ -1,0 +1,18 @@
+    <section class="section visit" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-card" data-reveal>
+          <p class="eyebrow">Visit us <small lang="ta">எங்களைச் சந்திக்க</small></p>
+          <h2 class="h2">Come for a <em>test drive</em></h2>
+          <p class="muted">See the three wheelers in person and take one for a drive around {{ town }}. Call or WhatsApp first and we'll have it ready.</p>
+          <ul class="visit-list">
+            <li><span class="ico"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span><small>Address</small>{{ address }}</span></li>
+            <li><span class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Call</small><a href="{{ call_href }}">{{ phone_display }}</a></span></li>
+            <li><span class="ico"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span><small>WhatsApp</small><a href="{{ wa_href }}" target="_blank" rel="noopener">Send us a message</a></span></li>
+          </ul>
+          <a class="btn btn-line" href="{{ map_link }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Get directions</span></a>
+        </div>
+        <div class="map" data-reveal>
+          <iframe title="Map of {{ town }}" src="{{ map_src }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>

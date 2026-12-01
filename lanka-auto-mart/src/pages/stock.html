@@ -1,0 +1,56 @@
+<!--
+title: Three wheelers for sale
+description: All the second-hand three wheelers for sale at Lanka Auto Mart, Eravur. Filter by brand, budget, year and engine.
+-->
+    <section class="page-head">
+      <div class="container">
+        <p class="crumbs"><a href="index.html">Home</a><span>/</span>Three wheelers</p>
+        <h1 class="page-title">Three wheelers <em>for sale</em></h1>
+        <p class="page-ta" lang="ta">விற்பனைக்கு உள்ள முச்சக்கர வண்டிகள்</p>
+      </div>
+      <div class="head-road" aria-hidden="true"><svg class="head-tuk" viewBox="0 0 400 260" style="--body:#ffc21a"><use href="#tuk"/><use class="tuk-wheel" href="#tuk-wheel" x="86" y="174" width="64" height="64"/><use class="tuk-wheel" href="#tuk-wheel" x="291" y="179" width="56" height="56"/></svg></div>
+    </section>
+
+    <section class="section stock">
+      <div class="container">
+        <form class="filters" data-filters role="search" action="stock.html" method="get">
+          <div class="f-top">
+            <label class="f-search">
+              <svg aria-hidden="true"><use href="#i-search"/></svg>
+              <input type="search" name="q" placeholder="Search: RE, 2018, blue, LAM-101…" aria-label="Search three wheelers" autocomplete="off">
+            </label>
+            <div class="f-chips" role="group" aria-label="Brand">
+              <button class="chip is-active" type="button" data-brand="" aria-pressed="true">All brands</button>{{ brand_chips }}
+            </div>
+            <input type="hidden" name="brand" value="">
+          </div>
+          <div class="f-row">
+            <label class="f-select"><span>Budget <small lang="ta">விலை</small></span><select name="max">{{ budget_options }}</select></label>
+            <label class="f-select"><span>Year from <small lang="ta">ஆண்டு</small></span><select name="from">{{ year_options }}</select></label>
+            <label class="f-select"><span>Engine <small lang="ta">இயந்திரம்</small></span><select name="stroke"><option value="">Any</option><option value="4">4-stroke</option><option value="2">2-stroke</option></select></label>
+            <label class="f-select"><span>Sort <small lang="ta">வரிசை</small></span><select name="sort"><option value="">Recommended</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="year-desc">Newest first</option><option value="km-asc">Lowest mileage</option></select></label>
+            <label class="f-check"><input type="checkbox" name="sold" value="1"><span>Show sold</span></label>
+          </div>
+          <noscript><button class="btn btn-ink btn-sm" type="submit">Apply</button></noscript>
+        </form>
+
+        <div class="stock-bar">
+          <p class="stock-count" aria-live="polite"><strong data-count>{{ stock_count }}</strong> <span data-count-label>three wheelers available</span></p>
+          <button class="link-btn" type="button" data-clear hidden>Clear filters</button>
+        </div>
+
+        <div class="v-grid" data-stock>
+{{ stock_cards }}
+        </div>
+
+        <div class="empty" data-empty hidden>
+          <svg class="empty-tuk" viewBox="0 0 400 260" style="--body:#c9cfd9" aria-hidden="true"><use href="#tuk"/><use href="#tuk-wheel" x="86" y="174" width="64" height="64"/><use href="#tuk-wheel" x="291" y="179" width="56" height="56"/></svg>
+          <h2>No three wheelers match those filters</h2>
+          <p>Try a wider budget or another brand, or tell us what you're looking for and we'll let you know when one comes in.</p>
+          <div class="hero-cta hero-cta--center">
+            <button class="btn btn-ink" type="button" data-clear><span>Clear filters</span></button>
+            <a class="btn btn-sun" href="{{ wa_href }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>Tell us what you need</span></a>
+          </div>
+        </div>
+      </div>
+    </section>

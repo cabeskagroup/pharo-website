@@ -1,0 +1,176 @@
+<!--
+title: Lanka Auto Mart, Eravur | Second-hand three wheelers for sale
+description: Second-hand three wheelers for sale in Eravur, Batticaloa District: Bajaj, TVS and Piaggio, with clear prices, test drives and help with leasing.
+-->
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <svg class="hero-palms" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <use class="palm palm--1" href="#palm" x="-10" y="70" width="190" height="350"/>
+        <use class="palm palm--2" href="#palm" x="120" y="150" width="140" height="270"/>
+        <use class="palm palm--3" href="#palm" x="1240" y="60" width="200" height="360"/>
+        <use class="palm palm--4" href="#palm" x="1150" y="170" width="130" height="250"/>
+      </svg>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><span class="pulse" aria-hidden="true"></span><span><span data-count-to="{{ stock_count }}">{{ stock_count }}</span> three wheelers ready to drive</span></p>
+          <h1 class="hero-title" data-hero-title>Your next <em>three wheeler</em> is waiting in Eravur</h1>
+          <p class="hero-ta" lang="ta">ஏறாவூரில் தரமான பாவித்த முச்சக்கர வண்டிகள்</p>
+          <p class="hero-lead">Second-hand Bajaj, TVS and Piaggio three wheelers with the price on every one. Come for a test drive, and we'll help you with leasing.</p>
+          <div class="hero-cta">
+            <a class="btn btn-sun" href="stock.html"><span>Browse three wheelers</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-ghost" href="{{ wa_href }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp us</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg class="hero-scene" viewBox="0 0 640 470">
+            <defs>
+              <radialGradient id="hero-sun" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#ffd85a"/>
+                <stop offset=".7" stop-color="#ffb020"/>
+                <stop offset="1" stop-color="#ff8a1f"/>
+              </radialGradient>
+            </defs>
+            <circle class="hero-sun" cx="440" cy="190" r="128" fill="url(#hero-sun)"/>
+            <g class="hero-lagoon" stroke="#ffc21a" stroke-linecap="round" fill="none">
+              <path d="M330 322 H560" stroke-opacity=".5" stroke-width="3"/>
+              <path d="M370 336 H520" stroke-opacity=".35" stroke-width="3"/>
+              <path d="M400 350 H490" stroke-opacity=".2" stroke-width="3"/>
+            </g>
+            <rect x="0" y="372" width="640" height="98" fill="#1a2233"/>
+            <rect x="0" y="372" width="640" height="5" fill="#2c3750"/>
+            <path class="road-dash" d="M-60 424 H700" stroke="#ffc21a" stroke-width="6" stroke-dasharray="40 30"/>
+            <g class="hero-tuk">
+              <svg x="70" y="132" width="460" height="299" viewBox="0 0 400 260" style="--body:#ffc21a">
+                <use href="#tuk"/>
+                <use class="hero-wheel" href="#tuk-wheel" x="86" y="174" width="64" height="64"/>
+                <use class="hero-wheel" href="#tuk-wheel" x="291" y="179" width="56" height="56"/>
+              </svg>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <form class="quick-search container" action="stock.html" method="get" data-reveal>
+        <div class="qs-field">
+          <label for="qs-brand">Brand <small lang="ta">வகை</small></label>
+          <select id="qs-brand" name="brand"><option value="">Any brand</option>{{ brand_options }}</select>
+        </div>
+        <div class="qs-field">
+          <label for="qs-max">Budget up to <small lang="ta">விலை வரம்பு</small></label>
+          <select id="qs-max" name="max">{{ budget_options }}</select>
+        </div>
+        <div class="qs-field">
+          <label for="qs-from">Year from <small lang="ta">ஆண்டு</small></label>
+          <select id="qs-from" name="from">{{ year_options }}</select>
+        </div>
+        <button class="btn btn-ink" type="submit"><svg aria-hidden="true"><use href="#i-search"/></svg><span>Search</span></button>
+      </form>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Bajaj RE</span><i></i><span lang="ta">முச்சக்கர வண்டிகள்</span><i></i><span>TVS King</span><i></i><span>Leasing help</span><i></i><span>Piaggio Ape</span><i></i><span lang="ta">லீசிங் வசதி</span><i></i><span>Exchange welcome</span><i></i>
+        <span>Bajaj RE</span><i></i><span lang="ta">முச்சக்கர வண்டிகள்</span><i></i><span>TVS King</span><i></i><span>Leasing help</span><i></i><span>Piaggio Ape</span><i></i><span lang="ta">லீசிங் வசதி</span><i></i><span>Exchange welcome</span><i></i>
+      </div>
+    </div>
+
+    <section class="section featured">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <div>
+            <p class="eyebrow">Fresh in stock <small lang="ta">புதிய வரவுகள்</small></p>
+            <h2 class="h2">Featured <em>three wheelers</em></h2>
+          </div>
+          <a class="link-arrow" href="stock.html">See all {{ stock_count }}<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="v-grid" data-cards>
+{{ featured_cards }}
+        </div>
+      </div>
+    </section>
+
+    <section class="section why">
+      <div class="container">
+        <div class="sec-head sec-head--center" data-reveal>
+          <p class="eyebrow">Why buy here <small lang="ta">ஏன் எங்களிடம்?</small></p>
+          <h2 class="h2">Buying a used three wheeler, <em>made easy</em></h2>
+        </div>
+        <div class="why-grid">
+          <article class="why-card" data-reveal>
+            <span class="why-ico"><svg aria-hidden="true"><use href="#i-tag"/></svg></span>
+            <h3>Clear prices <small lang="ta">தெளிவான விலைகள்</small></h3>
+            <p>Every three wheeler shows its price and mileage, so you can compare before you visit.</p>
+          </article>
+          <article class="why-card" data-reveal>
+            <span class="why-ico"><svg aria-hidden="true"><use href="#i-key"/></svg></span>
+            <h3>Test drive first <small lang="ta">சோதனை ஓட்டம்</small></h3>
+            <p>Take it for a drive around {{ town }} and check it over before you decide.</p>
+          </article>
+          <article class="why-card" data-reveal>
+            <span class="why-ico"><svg aria-hidden="true"><use href="#i-coins"/></svg></span>
+            <h3>Leasing help <small lang="ta">லீசிங் உதவி</small></h3>
+            <p>We help you apply for leasing and work out a monthly payment that suits you.</p>
+          </article>
+          <article class="why-card" data-reveal>
+            <span class="why-ico"><svg aria-hidden="true"><use href="#i-doc"/></svg></span>
+            <h3>Papers sorted <small lang="ta">ஆவணங்கள்</small></h3>
+            <p>We help with the ownership transfer and paperwork, so you drive away worry-free.</p>
+          </article>
+        </div>
+        <dl class="stats" data-reveal>
+          <div><dt>In stock now <small lang="ta">தற்போது உள்ளவை</small></dt><dd data-count-to="{{ stock_count }}">{{ stock_count }}</dd></div>
+          <div><dt>Brands <small lang="ta">வகைகள்</small></dt><dd data-count-to="{{ brand_count }}">{{ brand_count }}</dd></div>
+          <div><dt>Prices from <small lang="ta">விலை முதல்</small></dt><dd class="stats-price">{{ lowest_price }}</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section steps">
+      <div class="container">
+        <div class="sec-head sec-head--center" data-reveal>
+          <p class="eyebrow">How it works <small lang="ta">எப்படி வாங்குவது?</small></p>
+          <h2 class="h2">From first look <em>to the open road</em></h2>
+        </div>
+        <ol class="step-list">
+          <li data-reveal><span class="step-n">1</span><h3>Choose <small lang="ta">தேர்வு</small></h3><p>Browse our stock online or visit us in {{ town }}.</p></li>
+          <li data-reveal><span class="step-n">2</span><h3>Test drive <small lang="ta">சோதனை ஓட்டம்</small></h3><p>Drive it, check it, ask us anything.</p></li>
+          <li data-reveal><span class="step-n">3</span><h3>Pay or lease <small lang="ta">பணம் / லீசிங்</small></h3><p>Pay in full, or let us help you with leasing.</p></li>
+          <li data-reveal><span class="step-n">4</span><h3>Drive home <small lang="ta">வீட்டுக்கு</small></h3><p>We sort the transfer papers. The keys are yours.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section lease-section" id="leasing">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <div>
+            <p class="eyebrow">Leasing calculator <small lang="ta">லீசிங் கணிப்பான்</small></p>
+            <h2 class="h2">What will it cost <em>each month?</em></h2>
+          </div>
+          <a class="link-arrow" href="leasing.html">About leasing<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+<!-- @include lease-calc -->
+      </div>
+    </section>
+
+    <section class="sell-band">
+      <div class="container sell-grid">
+        <div class="sell-copy" data-reveal>
+          <p class="eyebrow">Sell or exchange <small lang="ta">விற்க / மாற்ற</small></p>
+          <h2 class="h2">Have a three wheeler <em>to sell?</em></h2>
+          <p>Tell us about it and we'll make you an offer, or put its value towards a newer one from our stock.</p>
+          <p class="ta" lang="ta">உங்கள் முச்சக்கர வண்டியை விற்க அல்லது மாற்ற எங்களைத் தொடர்பு கொள்ளுங்கள்.</p>
+          <div class="hero-cta">
+            <a class="btn btn-ink" href="sell.html"><span>Get an offer</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-line" href="{{ wa_sell_href }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp</span></a>
+          </div>
+        </div>
+        <div class="sell-art" aria-hidden="true">
+          <svg class="sell-tuk sell-tuk--back" viewBox="0 0 400 260" style="--body:#1d8a4e"><use href="#tuk"/><use href="#tuk-wheel" x="86" y="174" width="64" height="64"/><use href="#tuk-wheel" x="291" y="179" width="56" height="56"/></svg>
+          <span class="sell-swap"><svg><use href="#i-swap"/></svg></span>
+          <svg class="sell-tuk" viewBox="0 0 400 260" style="--body:#d23a2a"><use href="#tuk"/><use href="#tuk-wheel" x="86" y="174" width="64" height="64"/><use href="#tuk-wheel" x="291" y="179" width="56" height="56"/></svg>
+        </div>
+      </div>
+    </section>
+
+<!-- @include visit -->

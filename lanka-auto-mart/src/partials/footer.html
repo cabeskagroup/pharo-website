@@ -1,0 +1,34 @@
+  <footer class="site-footer">
+    <div class="footer-road" aria-hidden="true"><span></span></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo--light" href="{{ base }}index.html" aria-label="{{ name }}: home">
+          <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 400 260" style="--body:#ffc21a"><use href="#tuk"/><use href="#tuk-wheel" x="86" y="174" width="64" height="64"/><use href="#tuk-wheel" x="291" y="179" width="56" height="56"/></svg></span>
+          <span class="logo-word"><b>Lanka Auto Mart</b><small>{{ town }} · <span lang="ta">{{ town_ta }}</span></small></span>
+        </a>
+        <p>Second-hand three wheelers in {{ town }}, Batticaloa District.</p>
+        <p class="ta" lang="ta">{{ name_ta }}, {{ town_ta }}. பாவித்த முச்சக்கர வண்டிகள் விற்பனை.</p>
+      </div>
+      <div>
+        <h2 class="footer-h">Explore<small lang="ta">பார்வையிட</small></h2>
+        <ul class="footer-links">
+          <li><a href="{{ base }}stock.html">Three wheelers for sale</a></li>
+          <li><a href="{{ base }}sell.html">Sell or exchange yours</a></li>
+          <li><a href="{{ base }}leasing.html">Leasing calculator</a></li>
+          <li><a href="{{ base }}contact.html">Visit us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Talk to us<small lang="ta">தொடர்பு கொள்ள</small></h2>
+        <ul class="footer-links footer-contact">
+          <li><a href="{{ call_href }}"><svg aria-hidden="true"><use href="#i-phone"/></svg>{{ phone_display }}</a></li>
+          <li><a href="{{ wa_href }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a></li>
+          <li><a href="{{ map_link }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>{{ address }}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-this-year>2026</span> {{ name }}, {{ town }}.</p>
+      <p>Prices and availability change daily. Please call to confirm before you visit.</p>
+    </div>
+  </footer>

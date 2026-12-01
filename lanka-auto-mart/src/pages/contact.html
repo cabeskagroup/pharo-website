@@ -1,0 +1,39 @@
+<!--
+title: Contact and directions
+description: Call, WhatsApp or visit Lanka Auto Mart in Eravur, Batticaloa District, for second-hand three wheelers.
+-->
+    <section class="page-head">
+      <div class="container">
+        <p class="crumbs"><a href="index.html">Home</a><span>/</span>Contact</p>
+        <h1 class="page-title">Let's <em>talk</em></h1>
+        <p class="page-ta" lang="ta">எங்களைத் தொடர்பு கொள்ளுங்கள்</p>
+      </div>
+      <div class="head-road" aria-hidden="true"><svg class="head-tuk" viewBox="0 0 400 260" style="--body:#d23a2a"><use href="#tuk"/><use class="tuk-wheel" href="#tuk-wheel" x="86" y="174" width="64" height="64"/><use class="tuk-wheel" href="#tuk-wheel" x="291" y="179" width="56" height="56"/></svg></div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-cards">
+          <a class="c-card" href="{{ call_href }}" data-reveal><span class="why-ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><strong>Call us <small lang="ta">அழைக்க</small></strong><span>{{ phone_display }}</span></a>
+          <a class="c-card c-card--wa" href="{{ wa_href }}" target="_blank" rel="noopener" data-reveal><span class="why-ico"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><strong>WhatsApp <small lang="ta">வாட்ஸ்அப்</small></strong><span>Photos, prices and quick answers</span></a>
+          <a class="c-card" href="{{ map_link }}" target="_blank" rel="noopener" data-reveal><span class="why-ico"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><strong>Visit <small lang="ta">வருகை</small></strong><span>{{ address }}</span></a>
+        </div>
+
+        <div class="form-grid form-grid--contact">
+          <form class="form-card" data-wa-form data-wa-title="Enquiry" novalidate data-reveal>
+            <h2 class="form-title">Send us a message <small lang="ta">செய்தி அனுப்ப</small></h2>
+            <div class="form-fields">
+              <label class="field"><span>Your name <small lang="ta">பெயர்</small></span><input name="Name" autocomplete="name" required></label>
+              <label class="field"><span>Phone <small lang="ta">தொலைபேசி</small></span><input name="Phone" type="tel" autocomplete="tel" required></label>
+              <label class="field field--full"><span>I'm interested in <small lang="ta">ஆர்வம்</small></span><select name="Interested in">{{ vehicle_options }}</select></label>
+              <label class="field field--full"><span>Message <small lang="ta">செய்தி</small></span><textarea name="Message" rows="4" placeholder="Your budget, the colour you like, when you'd like to visit…"></textarea></label>
+            </div>
+            <button class="btn btn-sun btn-block" type="submit"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>Send on WhatsApp</span></button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <div class="map map--tall" data-reveal>
+            <iframe title="Map of {{ town }}" src="{{ map_src }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>

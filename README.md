@@ -85,3 +85,7 @@ Cinzel, Cormorant Garamond and Manrope, plus a 15-glyph subset of Noto Sans Egyp
 - Replace the stock photos and check every fact in the list above.
 - Replace the sample dishes in the menu book with the real menu.
 - For online payments or a room database, move to PHP/MySQL hosting (GitHub Pages only serves static files).
+
+## Also in this repository
+
+`lanka-auto-mart/` is a separate website for Lanka Auto Mart, Eravur (second-hand three wheelers), published at https://cabeskagroup.github.io/pharo-website/lanka-auto-mart/. It has its own README, build script and stock list, and can be moved to its own repository as it is.

@@ -1,0 +1,20 @@
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="{{ base }}index.html" aria-label="{{ name }}, {{ town }}: home">
+        <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 400 260" style="--body:#ffc21a"><use href="#tuk"/><use href="#tuk-wheel" x="86" y="174" width="64" height="64"/><use href="#tuk-wheel" x="291" y="179" width="56" height="56"/></svg></span>
+        <span class="logo-word"><b>Lanka Auto Mart</b><small>{{ town }} · <span lang="ta">{{ town_ta }}</span></small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="{{ base }}index.html" data-nav="index">Home<small lang="ta">முகப்பு</small></a>
+        <a href="{{ base }}stock.html" data-nav="stock">Three wheelers<small lang="ta">வாகனங்கள்</small></a>
+        <a href="{{ base }}sell.html" data-nav="sell">Sell or exchange<small lang="ta">விற்க / மாற்ற</small></a>
+        <a href="{{ base }}leasing.html" data-nav="leasing">Leasing<small lang="ta">லீசிங்</small></a>
+        <a href="{{ base }}contact.html" data-nav="contact">Contact<small lang="ta">தொடர்பு</small></a>
+        <a class="nav-call" href="{{ call_href }}"><svg aria-hidden="true"><use href="#i-phone"/></svg>{{ phone_display }}</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn-sun btn-sm" href="{{ wa_href }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>

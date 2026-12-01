@@ -1,0 +1,55 @@
+    <section class="vd" data-status="{{ v_status }}">
+      <div class="container">
+        <p class="crumbs crumbs--dark"><a href="../index.html">Home</a><span>/</span><a href="../stock.html">Three wheelers</a><span>/</span>{{ v_id }}</p>
+        <div class="vd-grid">
+          <div class="vd-gallery">
+            <div class="g-main">{{ v_main }}{{ v_badge }}</div>
+            <div class="g-thumbs">{{ v_thumbs }}</div>
+          </div>
+          <div class="vd-info">
+            {{ v_sold_note }}
+            <p class="v-year">{{ v_year }} · {{ v_colour }} · {{ v_id }}</p>
+            <h1 class="vd-title">{{ v_title }}</h1>
+            <p class="vd-price"><strong>{{ v_price }}</strong><span>{{ v_lakhs }}</span></p>
+            <div class="vd-actions">
+              <a class="btn btn-sun" href="{{ v_wa_href }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>Is it available?</span></a>
+              <a class="btn btn-ink" href="{{ call_href }}"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Call us</span></a>
+              <button class="btn btn-line btn-icon" type="button" data-share aria-label="Share this three wheeler"><svg aria-hidden="true"><use href="#i-share"/></svg></button>
+            </div>
+            <p class="vd-ta" lang="ta">இந்த வாகனம் இன்னும் கிடைக்குமா என WhatsApp இல் கேளுங்கள்.</p>
+            <dl class="vd-specs">{{ v_specs }}</dl>
+            <h2 class="vd-h">Highlights <small lang="ta">சிறப்பம்சங்கள்</small></h2>
+            <ul class="check-list">{{ v_highlights }}</ul>
+            {{ v_notes }}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lease-section">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">Leasing estimate <small lang="ta">லீசிங் கணிப்பு</small></p>
+            <h2 class="h2">About <em>{{ v_monthly_hint }}</em></h2>
+            <p class="muted">With 30% down over 36 months at 15% flat. Change the numbers to see your own payment.</p>
+          </div>
+        </div>
+<!-- @include lease-calc -->
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">You may also like <small lang="ta">இவற்றையும் பாருங்கள்</small></p>
+            <h2 class="h2">Similar <em>three wheelers</em></h2>
+          </div>
+          <a class="link-arrow" href="../stock.html">All three wheelers<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="v-grid v-grid--three" data-cards>
+{{ v_similar }}
+        </div>
+      </div>
+    </section>

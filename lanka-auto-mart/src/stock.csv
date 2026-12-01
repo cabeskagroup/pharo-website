@@ -1,0 +1,11 @@
+id,status,featured,brand,model,year,registered,engine,mileage_km,owners,colour,price_lkr,photos,highlights,notes
+LAM-101,available,yes,Bajaj,RE 4-Stroke,2018,2018,4-stroke petrol,48500,1,Blue,1850000,,Single owner; Service records; Good rear tyres,
+LAM-102,available,yes,Bajaj,RE 4-Stroke,2016,2016,4-stroke petrol,72300,2,Red,1575000,,New battery; Clean interior,
+LAM-103,available,yes,TVS,King 4-Stroke,2017,2017,4-stroke petrol,61000,1,Green,1425000,,Single owner; Smooth gearbox,
+LAM-104,available,yes,Bajaj,RE 4-Stroke,2020,2020,4-stroke petrol,24800,1,Black,2150000,,Low mileage; Single owner,
+LAM-105,available,no,Piaggio,Ape City,2015,2015,4-stroke petrol,83400,2,Maroon,1295000,,New seat covers; Recently serviced,
+LAM-106,reserved,yes,Bajaj,RE 4-Stroke,2019,2019,4-stroke petrol,39200,1,Yellow,1975000,,Single owner; Service records,
+LAM-107,available,no,TVS,King 4-Stroke,2014,2014,4-stroke petrol,96000,2,Blue,1195000,,Good running condition,
+LAM-108,available,no,Bajaj,RE 2-Stroke,2010,2010,2-stroke petrol,128000,3,Green,985000,,Budget choice; Good engine,
+LAM-109,available,no,Bajaj,RE 4-Stroke,2015,2015,4-stroke petrol,79000,2,Blue,1495000,,New front tyre; Clean papers,
+LAM-110,sold,no,Bajaj,RE 4-Stroke,2013,2013,4-stroke petrol,110000,2,Red,1125000,,Good running condition,

@@ -1,0 +1,38 @@
+          <div class="lease" data-lease>
+            <div class="lease-inputs">
+              <label class="lease-field">
+                <span class="lease-label">Vehicle price <small lang="ta">வாகன விலை</small></span>
+                <span class="money"><i>Rs.</i><input type="text" inputmode="numeric" name="price" value="{{ lease_default }}" data-money aria-label="Vehicle price in rupees"></span>
+              </label>
+              <label class="lease-field">
+                <span class="lease-label">Down payment <small lang="ta">முற்பணம்</small><output data-out="downPct">30%</output></span>
+                <input type="range" name="down" min="10" max="70" step="5" value="30">
+              </label>
+              <fieldset class="lease-field">
+                <legend class="lease-label">Period <small lang="ta">காலம்</small></legend>
+                <div class="seg">
+                  <label><input type="radio" name="months" value="12"><span>12<small>months</small></span></label>
+                  <label><input type="radio" name="months" value="24"><span>24<small>months</small></span></label>
+                  <label><input type="radio" name="months" value="36" checked><span>36<small>months</small></span></label>
+                  <label><input type="radio" name="months" value="48"><span>48<small>months</small></span></label>
+                  <label><input type="radio" name="months" value="60"><span>60<small>months</small></span></label>
+                </div>
+              </fieldset>
+              <label class="lease-field">
+                <span class="lease-label">Interest rate, flat per year <small lang="ta">வட்டி வீதம்</small><output data-out="ratePct">15%</output></span>
+                <input type="range" name="rate" min="8" max="30" step="0.5" value="15">
+              </label>
+            </div>
+            <div class="lease-result">
+              <p class="lease-label">Estimated monthly payment <small lang="ta">மாதாந்த தவணை</small></p>
+              <p class="lease-monthly"><span>Rs.</span><strong data-out="monthly">—</strong></p>
+              <dl class="lease-break">
+                <div><dt>Down payment</dt><dd data-out="downAmt">—</dd></div>
+                <div><dt>Amount financed</dt><dd data-out="financed">—</dd></div>
+                <div><dt>Total interest</dt><dd data-out="interest">—</dd></div>
+                <div><dt>Total you pay</dt><dd data-out="total">—</dd></div>
+              </dl>
+              <a class="btn btn-ink" data-lease-wa href="{{ wa_href }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>Ask us about leasing</span></a>
+              <p class="lease-note">An estimate using a flat interest rate. The leasing company sets the final rate and terms.</p>
+            </div>
+          </div>
